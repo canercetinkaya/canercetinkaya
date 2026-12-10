@@ -6,9 +6,9 @@
 <rect width="900" height="272" fill="url(#bg)"/><rect x="534" y="0" width="366" height="272" fill="url(#grid)"/>
 <path d="M0 44H900M533 44V272" stroke="#2D435E"/>
 <g fill="#81A0C2"><circle cx="29" cy="22" r="3"/><circle cx="43" cy="22" r="3"/><circle cx="57" cy="22" r="3"/></g>
-<text x="75" y="27" fill="#C4D6EB" font-family="monospace" font-size="13" letter-spacing="2">SECURITY WORKBENCH</text>
+<text x="75" y="27" fill="#C4D6EB" font-family="monospace" font-size="13" letter-spacing="2">MICROSOFT 365 / FIELD NOTES</text>
 <text x="870" y="27" fill="#C4D6EB" font-family="monospace" font-size="13" text-anchor="end">PORTFOLIO / M365</text>
-<text x="31" y="114" fill="#F4F8FF" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700">Caner Çetinkaya</text>
+<text x="31" y="114" fill="#F4F8FF" font-family="Segoe UI,Arial,sans-serif" font-size="47" font-weight="700">Security Workbench</text>
 <text x="34" y="154" fill="#96EEDB" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="600">From evidence to decisions.</text>
 <text x="34" y="205" fill="#CBD8E9" font-family="Segoe UI,Arial,sans-serif" font-size="17">Tenant posture · Licensing · Hands-on labs</text>
 <path d="M632 110H754Q775 110 775 131V167M632 110v56q0 18 18 18h87" fill="none" stroke="#809BB7" stroke-width="2" stroke-dasharray="5 7"/>
