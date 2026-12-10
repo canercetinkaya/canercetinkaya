@@ -4,10 +4,10 @@
 
 I build evidence-driven Microsoft 365 security tools: tenant assessments, licensing comparisons and hands-on labs. My focus is making security findings and decisions traceable to their source.
 
-<p align="center"><img src="./assets/workbench/hero.svg" width="900" alt="Security Workbench: assess tenant posture, compare products, verify controls in labs" /></p>
+<p align="center"><img src="./assets/workbench/workbench-panel.svg" width="900" alt="Security Workbench: assess tenant posture, compare products, verify controls in labs" /></p>
 
 <p align="center">
-  <a href="https://github.com/canercetinkaya/TenantBrief/blob/master/demo/source-evidence-example.md"><img src="./assets/workbench/assess.svg" width="222" height="44" alt="Read a sample finding" /></a>
+  <a href="https://github.com/canercetinkaya/TenantBrief/blob/master/demo/source-evidence-example.md"><img src="./assets/workbench/assess-link.svg" width="222" height="44" alt="Read a sample finding" /></a>
   <a href="https://capagraph.com/"><img src="./assets/workbench/compare.svg" width="222" height="44" alt="Open Capagraph" /></a>
   <a href="https://canercetinkaya.com/labs/"><img src="./assets/workbench/verify.svg" width="222" height="44" alt="Explore the Labs" /></a>
 </p>
